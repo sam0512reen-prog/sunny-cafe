@@ -29,7 +29,13 @@ header
     .hero img
 {
     display:block;
-    margin:20px auto;
+    max-width:100%;
+    height:auto;
+}
+.order-btn
+{
+    position:absolute;
+    z-index:1;
 }
     
     .hero button
