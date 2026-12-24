@@ -33,6 +33,8 @@ header
         cursor: pointer;
         font-size: 16px;
         transition: 0.3s;
+        display:block;
+        margin:20px auto;
     }
     .hero button:hover
     {
