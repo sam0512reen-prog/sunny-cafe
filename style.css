@@ -139,6 +139,7 @@ footer
     text-align: center;
     padding: 20px;
     margin-top: 20px;
+    line-height:1.6;
 }
 @media (max-width:600px)
 {
